@@ -1,7 +1,13 @@
 name: Epic
-description: A planned bundle of related issues, built on one epic branch with one pull request.
+description: Work that spans several sessions. One issue with phases, one epic branch, one pull request.
+labels:
+  - epic
 title: "epic: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues may be public. No host names, personal data or secrets here. Use placeholders such as `alice@example.com`.
   - type: textarea
     id: goal
     attributes:
@@ -17,11 +23,15 @@ body:
     validations:
       required: true
   - type: textarea
-    id: children
+    id: phases
     attributes:
-      label: Sub-issues
-      description: Add the sub-issues as native sub-issues, in dependency order. Dependencies are native "blocked by" links.
-      placeholder: Listed as native sub-issues.
+      label: Phases
+      description: One `## Phase N` section per phase, each with `- [ ]` checkboxes the Coder ticks off. Native sub-issues only when separate repos or PRs force them; dependencies are native "blocked by" links.
+      placeholder: |
+        ## Phase 1
+        - [ ]
+    validations:
+      required: true
   - type: textarea
     id: acceptance
     attributes:
@@ -43,7 +53,7 @@ body:
     id: quality
     attributes:
       label: Quality focus
-      description: The criteria this epic must meet in depth, each with one line on how.
+      description: Criteria to check in depth (see the quality table in the PR template), each with one line on how. Empty means a deep check of all.
   - type: textarea
     id: security
     attributes:

@@ -11,8 +11,7 @@ repository that has no templates of its own.
 | `.github/pull_request_template.md` | PR body: summary, verification, quality self-check |
 | `.github/ISSUE_TEMPLATE/*.yml` | Issue forms: epic, feature, bug, research |
 
-The rules behind them are in the hub (`docs/agents/workflow/` and
-`docs/agents/quality/`). Change the rules there first, then these files.
+The rules behind them are in the b1labs hub repo (private). Change the rules there first, then these files.
 
 ## Branches
 

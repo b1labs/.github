@@ -30,6 +30,8 @@ body:
       placeholder: |
         ## Phase 1
         - [ ]
+    validations:
+      required: true
   - type: textarea
     id: acceptance
     attributes:

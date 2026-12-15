@@ -16,7 +16,7 @@ repos: b1labs/<repo>#n. -->
 
 ## Verification
 
-Test depth: Light | Standard | Full
+Test depth: Light | Standard | Full <!-- keep one -->
 
 | # | Scenario | Pass criterion | Result | Evidence |
 |---|----------|----------------|--------|----------|

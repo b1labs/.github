@@ -1,7 +1,13 @@
 name: Feature
-description: One new capability, alone or as a sub-issue of an epic.
+description: One new capability. Follow-ups join an open issue as a checkbox; open a new issue only if none fits.
+labels:
+  - feature
 title: "feat: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues may be public. No host names, personal data or secrets here. Use placeholders such as `alice@example.com`.
   - type: textarea
     id: goal
     attributes:
@@ -35,9 +41,9 @@ body:
     id: quality
     attributes:
       label: Quality focus
-      description: The criteria to check in depth, each with one line on how.
+      description: Criteria to check in depth (see the quality table in the PR template), each with one line on how. Empty means a deep check of all.
   - type: textarea
     id: security
     attributes:
       label: Security
-      description: Beyond Light depth. What can go wrong, what we do about it, which test proves it.
+      description: Needed beyond Light depth. What can go wrong, what we do about it, which test proves it.

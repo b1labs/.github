@@ -1,12 +1,18 @@
 name: Bug
 description: Something does not work as intended.
+labels:
+  - bug
 title: "fix: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues may be public. No host names, personal data or secrets here. Use placeholders such as `alice@example.com`.
   - type: textarea
     id: what
     attributes:
       label: What happens
-      description: Observed behaviour, with a short excerpt of the error or log. Remove usernames, paths with names, hostnames, real names and company data first; this may be public.
+      description: Observed behaviour, with a short excerpt of the error or log. Trim to the relevant lines and remove usernames, paths with names, host names, real names and company data first.
     validations:
       required: true
   - type: textarea
@@ -38,4 +44,4 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: Suspected cause, related issues, what was already ruled out. Test depth and quality focus are added at triage, before the bug is marked ready.
+      description: Suspected cause, related issues, what was already ruled out. Test depth, quality focus and a test that fails without the fix are added at triage, before the bug is ready.

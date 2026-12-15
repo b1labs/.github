@@ -1,0 +1,61 @@
+name: Epic
+description: Work that spans several sessions. One issue with phases, one epic branch, one pull request.
+labels:
+  - epic
+title: "epic: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues may be public. No host names, personal data or secrets here. Use placeholders such as `alice@example.com`.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What this epic delivers and why, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Repositories and paths it touches. What is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: phases
+    attributes:
+      label: Phases
+      description: One `## Phase N` section per phase, each with `- [ ]` checkboxes the Coder ticks off. Native sub-issues only when separate repos or PRs force them; dependencies are native "blocked by" links.
+      placeholder: |
+        ## Phase 1
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance
+      description: Sentences that are true when the epic is done.
+    validations:
+      required: true
+  - type: dropdown
+    id: depth
+    attributes:
+      label: Test depth
+      options:
+        - Light
+        - Standard
+        - Full
+    validations:
+      required: true
+  - type: textarea
+    id: quality
+    attributes:
+      label: Quality focus
+      description: Criteria to check in depth (see the quality table in the PR template), each with one line on how. Empty means a deep check of all.
+  - type: textarea
+    id: security
+    attributes:
+      label: Security
+      description: What can go wrong, what we do about it, which test proves it. Or "none" with the reason.

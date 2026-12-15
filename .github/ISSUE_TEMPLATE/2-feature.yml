@@ -1,0 +1,49 @@
+name: Feature
+description: One new capability. Follow-ups join an open issue as a checkbox; open a new issue only if none fits.
+labels:
+  - feature
+title: "feat: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues may be public. No host names, personal data or secrets here. Use placeholders such as `alice@example.com`.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What a user or developer can do afterwards, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance
+      description: Sentences that are true when it is done. Each one gets a test.
+    validations:
+      required: true
+  - type: textarea
+    id: paths
+    attributes:
+      label: Paths
+      description: The narrowest paths the change touches.
+  - type: dropdown
+    id: depth
+    attributes:
+      label: Test depth
+      options:
+        - Light
+        - Standard
+        - Full
+    validations:
+      required: true
+  - type: textarea
+    id: quality
+    attributes:
+      label: Quality focus
+      description: Criteria to check in depth (see the quality table in the PR template), each with one line on how. Empty means a deep check of all.
+  - type: textarea
+    id: security
+    attributes:
+      label: Security
+      description: Needed beyond Light depth. What can go wrong, what we do about it, which test proves it.

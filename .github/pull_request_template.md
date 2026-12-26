@@ -44,7 +44,8 @@ expected ones are not. A check that did not run is "could not determine". -->
 
 <!-- Rate these six always. Add a row for each other criterion the diff
 touches: 1 Speed, 2 Both databases, 4 Layering, 5 Event safety,
-10 Docs: Articles and short texts changed or confirmed (`Docs-checked`),
+10 Docs (where the repo has articles: they and the short texts are changed or
+confirmed),
 12 Responsiveness, 13 Developer experience, 14 Threat model.
 Results: good, could be better, bad, n/a (the note says why). Every row
 other than good says in one line why and what to change. A bad blocks the
